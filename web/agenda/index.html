@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161a">
+<title>Calendar · Atrium</title>
+<style>
+  :root { --bg:#f5f3ee; --fg:#1c1d20; --dim:#6a6c72; --card:#ffffff; --line:#e2dfd7; --accent:#b4552d;
+          --personal:#2f7d6b; --work:#3b62c4; --board:#b4552d; --warn:#a4361f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161a; --fg:#ecebe7; --dim:#9a9ca3; --card:#1d2026; --line:#2c3038; --accent:#e58a5c;
+            --personal:#5cc0a8; --work:#7fa0f2; --board:#e58a5c; --warn:#f08a70; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+         padding: max(18px, env(safe-area-inset-top)) 16px 40px; }
+  .wrap { max-width:640px; margin:0 auto; }
+  header { display:flex; align-items:center; gap:10px; margin-bottom:12px; }
+  header a.back { color:var(--dim); text-decoration:none; font-size:26px; line-height:1; padding:4px 8px 6px 0; }
+  h1 { font-size:24px; letter-spacing:-0.02em; margin:0; font-weight:650; flex:1; }
+  .nav { display:flex; gap:6px; }
+  button { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line);
+           border-radius:10px; padding:7px 12px; min-height:38px; cursor:pointer; }
+  button:hover, button:focus-visible { border-color:var(--accent); outline:none; }
+  .legend { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; }
+  .chip { display:inline-flex; align-items:center; gap:7px; font-size:14px; padding:5px 11px; min-height:34px;
+          border-radius:999px; }
+  .chip[aria-pressed="false"] { opacity:.45; }
+  .dot { width:9px; height:9px; border-radius:50%; background:var(--c); flex:none; }
+  .notice { border:1px solid var(--warn); color:var(--warn); border-radius:12px; padding:9px 12px;
+            font-size:14px; margin:0 0 12px; }
+  h2 { font-size:14px; font-weight:600; color:var(--dim); margin:20px 0 6px; letter-spacing:.01em;
+       display:flex; gap:8px; align-items:baseline; }
+  h2.today { color:var(--accent); }
+  h2 small { font-weight:400; }
+  .day { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .row { display:flex; gap:10px; padding:10px 12px; border-top:1px solid var(--line); align-items:flex-start; }
+  .row:first-child { border-top:0; }
+  .row.past { opacity:.5; }
+  .time { flex:none; width:92px; font-size:13.5px; color:var(--dim); font-variant-numeric:tabular-nums;
+          padding-top:2px; }
+  .bar { flex:none; width:4px; align-self:stretch; border-radius:2px; background:var(--c); }
+  .what { min-width:0; flex:1; }
+  .what b { display:block; font-weight:550; overflow-wrap:anywhere; }
+  .what span { font-size:13.5px; color:var(--dim); }
+  .what a { color:inherit; text-decoration:none; }
+  .what a:hover b, .what a:focus-visible b { text-decoration:underline; }
+  .none { padding:10px 12px; color:var(--dim); font-size:14px; }
+  .late h2 { color:var(--warn); }
+  footer { margin-top:22px; color:var(--dim); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="/" aria-label="Back to the index">‹</a>
+    <h1>Calendar</h1>
+    <div class="nav">
+      <button id="prev" aria-label="Earlier">‹</button>
+      <button id="today">Today</button>
+      <button id="next" aria-label="Later">›</button>
+    </div>
+  </header>
+  <div class="legend" id="legend"></div>
+  <div id="notices"></div>
+  <main id="days"><p class="none">Loading…</p></main>
+  <footer id="foot"></footer>
+</div>
+<script src="/calendar/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+[
+  {"name": "cisa-kev", "kind": "kev", "strong": true, "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"},
+  {"name": "defillama-hacks", "kind": "llama", "strong": true, "url": "https://api.llama.fi/hacks"},
+  {"name": "hacker-news", "kind": "hn", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points%3E500&hitsPerPage=20"},
+  {"name": "github-status", "strong": true, "category": "outage", "url": "https://www.githubstatus.com/history.atom", "skip": "scheduled|maintenance|^[A-Z]{3} \\("},
+  {"name": "cloudflare-status", "strong": true, "category": "outage", "url": "https://www.cloudflarestatus.com/history.atom", "skip": "scheduled|maintenance|^[A-Z]{3} \\("},
+  {"name": "aws-status", "strong": true, "category": "outage", "url": "https://status.aws.amazon.com/rss/all.rss", "skip": "scheduled|maintenance|^[A-Z]{3} \\("},
+  {"name": "sec-press", "strong": true, "category": "regulatory", "url": "https://www.sec.gov/news/pressreleases.rss"},
+  {"name": "bcb-noticias", "strong": true, "category": "regulatory", "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias"},
+  {"name": "rekt", "url": "https://rekt.news/rss/feed.xml"},
+  {"name": "bleepingcomputer", "url": "https://www.bleepingcomputer.com/feed/"},
+  {"name": "the-record", "url": "https://therecord.media/feed"},
+  {"name": "krebs", "url": "https://krebsonsecurity.com/feed/"},
+  {"name": "the-hacker-news", "url": "https://thehackernews.com/feeds/posts/default"},
+  {"name": "coindesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
+  {"name": "the-block", "url": "https://www.theblock.co/rss.xml"},
+  {"name": "portal-do-bitcoin", "url": "https://portaldobitcoin.uol.com.br/feed/"},
+  {"name": "livecoins", "url": "https://livecoins.com.br/feed/"},
+  {"name": "criptofacil", "url": "https://www.criptofacil.com/feed/"},
+  {"name": "infomoney", "url": "https://www.infomoney.com.br/feed/"}
+]

@@ -1,0 +1,41 @@
+{
+  "watch": {
+    "providers": [
+      "AWS",
+      "Amazon Web Services",
+      "Cloudflare",
+      "GitHub",
+      "Google Cloud",
+      "Azure",
+      "Okta",
+      "Snowflake",
+      "Databricks",
+      "Slack"
+    ],
+    "crypto": [
+      "Tether",
+      "USDT",
+      "USDC",
+      "Circle",
+      "Binance",
+      "Coinbase",
+      "Kraken",
+      "Ledger",
+      "MetaMask"
+    ],
+    "payments": [
+      "Pix",
+      "Visa",
+      "Mastercard",
+      "Stripe",
+      "Adyen"
+    ],
+    "ai": [
+      "OpenAI",
+      "Anthropic",
+      "DeepMind",
+      "Nvidia"
+    ]
+  },
+  "mute": []
+}

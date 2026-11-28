@@ -1,0 +1,12 @@
+# Secrets and machine state never belong here.
+*.env.local
+*.token
+*.key
+*.pem
+*.db
+config.yml
+openclaw.json*
+.DS_Store
+__pycache__/
+.venv/
+*.bundle
