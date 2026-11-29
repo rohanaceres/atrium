@@ -1,5 +1,7 @@
 # Atrium
 
+[![tests](https://github.com/rohanaceres/atrium/actions/workflows/test.yml/badge.svg)](https://github.com/rohanaceres/atrium/actions/workflows/test.yml)
+
 **A local-first backbone for self-hosted AI agents. LLMs fill forms; code makes the decisions.**
 
 Atrium is the plumbing around a personal AI assistant that runs on your own machine. It gives
