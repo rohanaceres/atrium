@@ -12,9 +12,10 @@ jobs:
   test:
     runs-on: ${{ matrix.os }}
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
-        python: ["3.9", "3.12"]
+        python: ["3.10", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,3 +25,11 @@ jobs:
         run: python -m pip install -r agenda/requirements.txt
       - name: Unit tests
         run: python -m unittest discover -s tests -v
+
+  # The services run on macOS's own Python (/usr/bin/python3), standard library only.
+  macos-system-python:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit tests on the system Python
+        run: /usr/bin/python3 --version && /usr/bin/python3 -m unittest discover -s tests -v
