@@ -1,0 +1,17 @@
+{
+  "id": "main",
+  "allowlist": ["{{ATRIUM_BIN}}/atrium-commit"],
+  "entry": {
+    "identity": {"name": "Andrea", "emoji": "🗂️", "theme": "composed, precise executive assistant"},
+    "workspace": "{{WORKSPACE}}",
+    "thinkingDefault": "off",
+    "tools": {
+      "profile": "minimal",
+      "alsoAllow": ["read", "write", "edit", "exec", "memory_search", "memory_get"],
+      "fs": {"workspaceOnly": true},
+      "exec": {"mode": "allowlist"},
+      "deny": ["process", "browser", "web_search", "web_fetch", "gateway", "automations", "sessions_spawn",
+               "message", "wiki_apply"]
+    }
+  }
+}

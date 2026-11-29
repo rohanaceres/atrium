@@ -1,0 +1,18 @@
+{
+  "id": "main",
+  "allowlist": ["{{ATRIUM_BIN}}/atrium-commit"],
+  "entry": {
+    "identity": {"name": "Mercury", "emoji": "☿", "theme": "guide of the Atrium"},
+    "workspace": "{{WORKSPACE}}",
+    "thinkingDefault": "off",
+    "tools": {
+      "profile": "minimal",
+      "alsoAllow": ["read", "write", "edit", "exec", "memory_search", "memory_get", "wiki_search", "wiki_get",
+                    "sessions_list", "sessions_history", "sessions_spawn", "sessions_yield", "subagents"],
+      "fs": {"workspaceOnly": true},
+      "exec": {"mode": "allowlist"},
+      "deny": ["process", "browser", "gateway", "automations", "wiki_apply"]
+    },
+    "subagents": {"allowAgents": ["minerva"], "requireAgentId": true}
+  }
+}

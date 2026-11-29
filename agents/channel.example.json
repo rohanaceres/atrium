@@ -1,0 +1,7 @@
+{
+  "_comment": "Example channel settings to merge into your OpenClaw config. Only people you pair can talk to the agent; groups are off.",
+  "channels": {
+    "signal": {"enabled": true, "account": "<the agent's own number>", "dmPolicy": "pairing", "groupPolicy": "disabled", "configWrites": false}
+  },
+  "tools": {"exec": {"mode": "allowlist"}}
+}

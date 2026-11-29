@@ -1,0 +1,16 @@
+{
+  "id": "minerva",
+  "allowlist": [],
+  "entry": {
+    "identity": {"name": "Minerva", "emoji": "🦉", "theme": "skeptical, patient, evidence-driven scholar of the Atrium"},
+    "workspace": "{{WORKSPACE}}",
+    "tools": {
+      "profile": "minimal",
+      "alsoAllow": ["memory_search", "memory_get", "wiki_status", "wiki_search", "wiki_get",
+                    "web_search", "web_fetch", "read", "write"],
+      "fs": {"workspaceOnly": true},
+      "deny": ["exec", "process", "edit", "apply_patch", "wiki_apply", "browser", "gateway", "automations",
+               "message", "sessions_spawn"]
+    }
+  }
+}

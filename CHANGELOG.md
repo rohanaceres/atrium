@@ -2,6 +2,15 @@
 
 All notable changes to this project are listed here. Versions follow [SemVer](https://semver.org).
 
+## [Unreleased]
+
+### Added
+
+- **Agents:** three OpenClaw agents in `agents/` (a guide, a researcher and an executive
+  assistant), each with its rules and a permissions sample. Commands only from an
+  allowlist, files only in the agent's workspace. `scripts/50-agents-render.py` fills
+  them in for your setup without overwriting anything, and `tests/test_agents.py` checks them.
+
 ## [0.1.0] - 2026-11-29
 
 First public version, extracted from a personal setup that has been running daily.

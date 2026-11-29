@@ -52,6 +52,7 @@ flowchart LR
 | Calendar | `agenda/` | A read-only page that merges iCal feeds, events pushed through the API, and items due on the board. |
 | Identity | `identity/` | Verifies Cloudflare Access tokens (RS256, standard library) and maps the visitor's email to a person in a local registry. |
 | Client | `client/` | A small Python client for the intake API. |
+| Agents | `agents/` | Three OpenClaw agents (a guide, a researcher, an executive assistant): their rules and the permissions they need. See [agents/README.md](agents/README.md). |
 
 ## Screenshots
 
