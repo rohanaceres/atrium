@@ -122,14 +122,14 @@
     line.appendChild(el("span", null, "Last cycle " + ago(st.last_cycle) + ", one every " + st.every_minutes + " minutes."));
     box.appendChild(line);
     var l2 = el("div", "stat");
-    l2.textContent = "Today: " + st.today.cycles + " cycles, " + st.today.new_items + " new items, " +
+    l2.textContent = "Today: " + st.today.cycles + (st.today.cycles === 1 ? " cycle, " : " cycles, ") + st.today.new_items + " new items, " +
       st.today.model_calls + " model calls. Alerts " + st.caps.alerts_day[0] + " of " + st.caps.alerts_day[1] +
       " in the last day, " + st.caps.alerts_hour[0] + " of " + st.caps.alerts_hour[1] + " in the last hour. Quiet hours " +
       st.caps.quiet.from + ":00 to " + pad(st.caps.quiet.to) + ":00" + (st.caps.quiet.now ? " (now)" : "") +
       ". Digest at " + st.digest.hour + ":00" + (st.digest.sent_today ? " (sent)" : "") + ".";
     box.appendChild(l2);
     if (st.mode !== "live") {
-      box.appendChild(el("div", "stat small", "In shadow mode nothing is sent as an alert. To go live, on the Mac mini: atrium-watchdog mode live"));
+      box.appendChild(el("div", "stat small", "In shadow mode nothing is sent as an alert. To go live, on the machine that runs it: atrium-watchdog mode live"));
     }
     main.appendChild(box);
 
@@ -177,7 +177,7 @@
       wb.appendChild(terms);
     });
     wb.appendChild(el("div", "stat small", "Muted: " + (s.watchlist.mute.length ? s.watchlist.mute.join(", ") : "nothing") +
-      ". Numbers are matches in the last 7 days. Edit ~/.atrium/watchdog/watchlist.json on the Mac mini."));
+      ". Numbers are matches in the last 7 days. Edit ~/.atrium/watchdog/watchlist.json on the machine that runs it."));
     main.appendChild(wb);
 
     document.getElementById("foot").textContent = "Updated " + hm(new Date(s.generated)) + " · read-only";

@@ -57,6 +57,7 @@ h2 small { font-weight:400; }
 .act .fail { color:var(--warn); }
 .none { padding:11px 12px; color:var(--dim); font-size:14px; }
 .more { display:block; width:100%; margin-top:12px; }
+.more[hidden] { display:none; }
 footer { margin-top:22px; color:var(--dim); font-size:13px; }
 .stat { padding:11px 12px; font-size:14.5px; }
 .stat b { font-weight:600; }

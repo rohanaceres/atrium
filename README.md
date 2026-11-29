@@ -53,6 +53,19 @@ flowchart LR
 | Identity | `identity/` | Verifies Cloudflare Access tokens (RS256, standard library) and maps the visitor's email to a person in a local registry. |
 | Client | `client/` | A small Python client for the intake API. |
 
+## Screenshots
+
+Watchdog's two pages, on made-up data (`python3 scripts/demo_watchdog.py` serves them locally):
+
+<p>
+  <img src="docs/images/watchdog-findings.jpg" alt="Watchdog findings: one line per story, newest first, with every source linked and a would-be alert marked" width="340">
+  &nbsp;
+  <img src="docs/images/watchdog-status.jpg" alt="How Watchdog works: each story's score spelled out and the verdict in words" width="340">
+</p>
+
+On the left, what Watchdog kept, newest first; the dot marks a story that would have been an
+alert (two independent outlets, high severity). On the right, why: every score is spelled out.
+
 ## Quickstart (macOS)
 
 Requirements: macOS, Python 3.9+, [Ollama](https://ollama.com) with one model, and optionally
